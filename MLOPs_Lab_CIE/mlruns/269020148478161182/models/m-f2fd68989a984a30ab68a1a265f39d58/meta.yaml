@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/3214s/Documents/Codex/2026-05-04/files-mentioned-by-the-user-mlops/Internals_Basics/MLOPs_Lab_CIE/mlruns/269020148478161182/models/m-f2fd68989a984a30ab68a1a265f39d58/artifacts
+creation_timestamp: 1777868729059
+experiment_id: '269020148478161182'
+last_updated_timestamp: 1777868740154
+model_id: m-f2fd68989a984a30ab68a1a265f39d58
+model_type: null
+name: model
+source_run_id: e19021965f2841dd81a33d6b65736b2d
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/3214s/Documents/Codex/2026-05-04/files-mentioned-by-the-user-mlops/Internals_Basics/MLOPs_Lab_CIE/mlruns/269020148478161182/3333b29a447b47c9a4b89f85f6e38404/artifacts
+end_time: 1777868746617
+entry_point_name: ''
+experiment_id: '269020148478161182'
+lifecycle_stage: active
+run_id: 3333b29a447b47c9a4b89f85f6e38404
+run_name: baseline-RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777868740306
+status: 3
+tags: []
+user_id: 3214s

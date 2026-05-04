@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "pipewatch-corrosion-risk-score-predictor",
+    "version": 1,
+    "run_id": "0d5a03bc712a4b39b73fd95b082c3da7",
+    "source_metric": "mae",
+    "source_metric_value": 9.272126761904758
+}

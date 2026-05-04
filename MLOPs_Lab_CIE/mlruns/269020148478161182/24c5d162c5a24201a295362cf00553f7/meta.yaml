@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/3214s/Documents/Codex/2026-05-04/files-mentioned-by-the-user-mlops/Internals_Basics/MLOPs_Lab_CIE/mlruns/269020148478161182/24c5d162c5a24201a295362cf00553f7/artifacts
+end_time: 1777868777922
+entry_point_name: ''
+experiment_id: '269020148478161182'
+lifecycle_stage: active
+run_id: 24c5d162c5a24201a295362cf00553f7
+run_name: trial-12
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777868777808
+status: 3
+tags: []
+user_id: 3214s

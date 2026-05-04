@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/3214s/Documents/Codex/2026-05-04/files-mentioned-by-the-user-mlops/Internals_Basics/MLOPs_Lab_CIE/mlruns/269020148478161182/0d5a03bc712a4b39b73fd95b082c3da7/artifacts
+end_time: 1777868789277
+entry_point_name: ''
+experiment_id: '269020148478161182'
+lifecycle_stage: active
+run_id: 0d5a03bc712a4b39b73fd95b082c3da7
+run_name: tuning-pipewatch
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777868765092
+status: 3
+tags: []
+user_id: 3214s

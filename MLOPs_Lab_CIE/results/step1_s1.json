@@ -1,0 +1,22 @@
+{
+    "experiment_name": "pipewatch-corrosion-risk-score",
+    "models": [
+        {
+            "name": "Lasso",
+            "mae": 6.317068285577916,
+            "rmse": 7.825318413379614,
+            "r2": 0.7143546918359345,
+            "mape": 0.11132790756128555
+        },
+        {
+            "name": "RandomForest",
+            "mae": 9.171779999999988,
+            "rmse": 10.493557783611797,
+            "r2": 0.4863484824988945,
+            "mape": 0.18123356067589366
+        }
+    ],
+    "best_model": "Lasso",
+    "best_metric_name": "mae",
+    "best_metric_value": 6.317068285577916
+}

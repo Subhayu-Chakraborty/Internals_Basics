@@ -1,0 +1,16 @@
+creation_timestamp: 1777868815106
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1777868815106
+model_id: m-306006cc02694fd296e3589ba2951869
+name: pipewatch-corrosion-risk-score-predictor
+run_id: 0d5a03bc712a4b39b73fd95b082c3da7
+run_link: null
+source: models:/m-306006cc02694fd296e3589ba2951869
+status: READY
+status_message: null
+storage_location: file:///C:/Users/3214s/Documents/Codex/2026-05-04/files-mentioned-by-the-user-mlops/Internals_Basics/MLOPs_Lab_CIE/mlruns/269020148478161182/models/m-306006cc02694fd296e3589ba2951869/artifacts
+user_id: null
+version: 1
+workspace: default

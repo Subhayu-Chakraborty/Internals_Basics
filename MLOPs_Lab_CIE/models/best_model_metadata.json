@@ -1,0 +1,6 @@
+{
+    "model": "RandomForest",
+    "version": "1.0",
+    "run_id": "0d5a03bc712a4b39b73fd95b082c3da7",
+    "mae": 9.272126761904758
+}
